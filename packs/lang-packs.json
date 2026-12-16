@@ -1,0 +1,53 @@
+{
+ "version": "2026-12-16",
+ "packs": [
+  {
+   "lang": "es",
+   "name": "Español (España)",
+   "file": "pokemon-es.json",
+   "size": 3413489,
+   "cards": 15372,
+   "sha256": "42b0961d0e95657b81ab81e61cd77cd5f579d6071c5d8d3c46fb0ea12d4c283d"
+  },
+  {
+   "lang": "es-419",
+   "name": "Español Latino",
+   "file": "pokemon-es-419.json",
+   "size": 3408635,
+   "cards": 15372,
+   "sha256": "b50aba1d05177276ed379d81d26fdad73d1e189efd58406d08407790b3cd103b"
+  },
+  {
+   "lang": "fr",
+   "name": "Français",
+   "file": "pokemon-fr.json",
+   "size": 5632789,
+   "cards": 19482,
+   "sha256": "d9b638c68dda9d15b14b2c0ed036655938e413c9b476f2133a663b02483588c5"
+  },
+  {
+   "lang": "de",
+   "name": "Deutsch",
+   "file": "pokemon-de.json",
+   "size": 5824837,
+   "cards": 19801,
+   "sha256": "806c499d62e26f982b5a109f78cda1ed9a63a5d1b66a8dcb9124bc5c15f6856f"
+  },
+  {
+   "lang": "it",
+   "name": "Italiano",
+   "file": "pokemon-it.json",
+   "size": 3484057,
+   "cards": 14192,
+   "sha256": "493b006529403f0eb3000e5d9a0925dd9059e6617acf74e76e0f1dcc13841107"
+  },
+  {
+   "lang": "pt",
+   "name": "Português",
+   "file": "pokemon-pt.json",
+   "size": 3431902,
+   "cards": 14062,
+   "sha256": "0b2b8476f2ab6454e12b3c4f04a0ac66c28adac4a61756aa70412689d857138a"
+  }
+ ]
+}

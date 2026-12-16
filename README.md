@@ -6,7 +6,7 @@ Language packs for **CardCast GLC** (a Pokémon TCG GLC overlay for OBS). The ap
 
 ## Contenido / Contents
 
-Cada Release trae / Each release has:
+La carpeta `packs/` trae / The `packs/` folder has:
 
 - `pokemon-<idioma>.json`: nombres de cartas, ataques, Habilidades y textos, más las etiquetas del overlay en ese idioma (`_labels`) · card names, attacks, Abilities and texts, plus the overlay labels in that language.
 - `lang-packs.json`: el índice (idioma, peso, cantidad de cartas y huella `sha256`). La app verifica cada archivo con esa huella antes de guardarlo · the index (language, size, card count and `sha256`); the app checks every file against it before saving it.
